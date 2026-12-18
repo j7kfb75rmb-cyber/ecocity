@@ -1,0 +1,34 @@
+# зависимости и сборка
+vendor/
+node_modules/
+ecocity/vendor/
+ecocity/node_modules/
+ecocity/public/build/
+ecocity/public/hot
+ecocity/public/storage
+ecocity/storage/*.key
+
+# секреты
+.env
+.env.*
+!.env.example
+ecocity/.env
+ecocity/.env.*
+!ecocity/.env.example
+
+# логи, кэш, загрузки
+ecocity/storage/logs/*
+ecocity/storage/framework/cache/*
+ecocity/storage/framework/sessions/*
+ecocity/storage/framework/views/*
+ecocity/storage/framework/testing/*
+ecocity/storage/app/public/*
+!**/.gitignore
+
+# IDE и ОС
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
+.phpunit.result.cache
